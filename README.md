@@ -15,7 +15,8 @@ Shubham AI Desk – Personal AI Workspace with AI Interview Assistant, Resume-Ba
 
 [Portfolio](https://shubham-portfolio-six-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shubham-shrivastav-911078294/) · [GitHub](https://github.com/shubhamshrivastav1)
 
-<img src="docs/screenshots/overview.png" alt="Shubham AI Desk - overview dashboard" width="100%">
+<img width="100%" alt="Shubham AI Desk - overview dashboard" src="https://github.com/user-attachments/assets/782fccff-bf87-453e-ba01-1f9257234b58" />
+
 
 </div>
 
@@ -41,25 +42,38 @@ The assistant is instructed to stay grounded: it must not invent experience, ski
 
 ### AI interview assistant
 
-<img src="docs/screenshots/ai-chat.png" alt="Chat with Shubham AI" width="100%">
+
+<img width="100%" height="912" alt="Chat with Shubham AI" src="https://github.com/user-attachments/assets/cf50ff37-3bb6-4a96-a26b-4e924f902e91" />
+
 
 ### Portfolio sections
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/about-skills.png" alt="About and skills"><br><sub><b>About and Skills</b></sub></td>
-    <td width="50%"><img src="docs/screenshots/experience.png" alt="Work experience"><br><sub><b>Work Experience</b></sub></td>
+    <td width="50%"><img alt="image" src="https://github.com/user-attachments/assets/b1e7dd1b-1d1d-427f-980c-f1aadf2384eb" />
+<br><sub><b>About and Skills</b></sub></td>
+    <td width="50%"><img alt="image" src="https://github.com/user-attachments/assets/0e59853d-da21-4560-aa2f-1bac1dbdff24" />
+<br><sub><b>Work Experience</b></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/projects.png" alt="Featured projects"><br><sub><b>Featured Projects</b></sub></td>
-    <td width="50%"><img src="docs/screenshots/education.png" alt="Education and certifications"><br><sub><b>Education and Certifications</b></sub></td>
+    <td width="50%"><img alt="image" src="https://github.com/user-attachments/assets/7241e16b-35c8-4369-a87d-393f1953ed2a" />
+<br><sub><b>Featured Projects</b></sub></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/8522e282-e735-481c-960e-79bff101f01a" />
+<br><sub><b>Education and Certifications</b></sub></td>
   </tr>
 </table>
 
 ### Mobile
 
 <div align="center">
-  <img src="docs/screenshots/mobile.png" alt="Mobile layout" width="320">
+  <img width="320" alt="Mobile layout" src="https://github.com/user-attachments/assets/e9469c76-10d0-4c48-99f6-d94f7229fcbf" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="320" alt="Mobile layout" src="https://github.com/user-attachments/assets/6e2ebef2-1f9d-4b99-b381-3a5ab62b637e" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="320" alt="image" src="https://github.com/user-attachments/assets/8742a046-e928-45d3-ba50-f03b68096134" />
+
+
+
 </div>
 
 ## How it works
