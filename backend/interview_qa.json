@@ -1,0 +1,1307 @@
+{
+  "title": "HireMeAI Interview Question & Answer Bank",
+  "version": "1.0",
+  "candidate_profile_basis": {
+    "name": "Shubham Shrivastav",
+    "headline": "Full Stack Developer (MERN)",
+    "location": "Mumbai, Maharashtra",
+    "education": [
+      "MCA, Mumbai Educational Trust (MET), Mumbai — July 2026, CGPA 8.36",
+      "B.Sc. Computer Science, S.K. Somaiya College — April 2021, CGPA 7.93"
+    ],
+    "experience": [
+      "Analyst, eClerx Services Limited — February 2026 to August 2026"
+    ],
+    "projects": ["QuickShow", "GreenCart"]
+  },
+  "usage_instructions": [
+    "Answers are drafted from the candidate resume and standard technical interview knowledge.",
+    "Do not treat unknown personal details as facts. Update salary, notice period, joining date, relocation, shift preference, hobbies, and reasons for leaving to match the candidate's real situation.",
+    "For project implementation details not stated in the resume, verify the actual code before claiming a specific implementation.",
+    "Use answers as speaking guides; personalize them naturally rather than memorizing word for word."
+  ],
+  "total_questions": 183,
+  "questions": [
+    {
+      "id": 1,
+      "category": "HR & Introduction",
+      "question": "Tell me about yourself.",
+      "answer": "I am a Full Stack Developer focused on the MERN stack: MongoDB, Express.js, React.js, and Node.js. I have hands-on experience building responsive web applications, REST APIs, authentication flows, and database-backed projects. I worked as an Analyst at eClerx Services Limited, where I maintained UI components across live web pages and collaborated with a cross-functional team. I have also built QuickShow, a movie-ticket booking platform, and GreenCart, a grocery-delivery application. I am now looking to grow as a Full Stack or MERN Developer.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 2,
+      "category": "HR & Introduction",
+      "question": "Walk me through your resume.",
+      "answer": "My background combines a Master of Computer Applications from Mumbai Educational Trust with practical web-development experience. My core skills include JavaScript, React, Node.js, Express, MongoDB, Java, Python, and SQL. At eClerx, I worked on UI maintenance, cross-browser compatibility, content integration, and issue resolution for live websites. My projects include QuickShow, with movie discovery, seat selection, Stripe payments, Clerk authentication, and an admin dashboard, and GreenCart, with JWT authentication, cart management, REST APIs, and seller-side inventory and order handling.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 3,
+      "category": "HR & Introduction",
+      "question": "Why should we hire you?",
+      "answer": "I bring a combination of practical full-stack project experience, exposure to live production websites, and a willingness to learn. I understand how frontend interfaces connect to APIs and databases, and I have worked with authentication, payment integration, dashboards, and responsive UI. I also value collaboration, debugging, and writing maintainable code. I would bring a responsible attitude and keep improving based on the team's feedback.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 4,
+      "category": "HR & Introduction",
+      "question": "Why do you want to become a software developer?",
+      "answer": "I enjoy solving problems and turning requirements into working applications. Full-stack development lets me work across the user interface, backend logic, APIs, and databases, so I can understand a feature end to end. Building projects such as QuickShow and GreenCart strengthened my interest in this field.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 5,
+      "category": "HR & Introduction",
+      "question": "Why are you interested in this role?",
+      "answer": "The role matches my experience and learning goals in web and full-stack development. I am interested in contributing to real product features, working with experienced developers, and improving my skills in frontend, backend, APIs, and databases.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 6,
+      "category": "HR & Introduction",
+      "question": "What are your strengths?",
+      "answer": "My strengths include a practical understanding of the MERN stack, willingness to learn, problem-solving, and attention to UI details. My eClerx experience also helped me work with cross-functional teammates and handle issues in live web environments.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 7,
+      "category": "HR & Introduction",
+      "question": "What is your weakness?",
+      "answer": "I am continuing to improve how I estimate development tasks and break larger requirements into smaller steps. I work on this by clarifying requirements early, making a plan, and testing incrementally.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 8,
+      "category": "HR & Introduction",
+      "question": "Where do you see yourself in five years?",
+      "answer": "I see myself as a dependable full-stack engineer who can own features from requirement understanding through deployment, contribute to technical decisions, and support junior teammates while continuing to learn.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 9,
+      "category": "HR & Introduction",
+      "question": "What motivates you?",
+      "answer": "I am motivated by solving practical problems, learning technologies, and seeing a feature work reliably for users. Completing end-to-end project functionality is especially satisfying.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 10,
+      "category": "HR & Introduction",
+      "question": "How do you handle pressure or tight deadlines?",
+      "answer": "I first clarify the expected outcome and deadline, then break the work into smaller priorities. I focus on the highest-impact tasks, communicate blockers early, and test the important flows before considering the work complete.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 11,
+      "category": "HR & Introduction",
+      "question": "How do you handle feedback?",
+      "answer": "I listen carefully, ask questions if something is unclear, and use feedback to improve the result. I see code reviews and feedback as opportunities to learn better practices.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 12,
+      "category": "HR & Introduction",
+      "question": "Do you prefer working independently or in a team?",
+      "answer": "I am comfortable with both. I can take responsibility for an assigned task independently, and I also value collaboration when discussing requirements, debugging, or integrating work across frontend and backend.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 13,
+      "category": "HR & Introduction",
+      "question": "How do you prioritize multiple tasks?",
+      "answer": "I consider business impact, urgency, dependencies, and effort. I confirm priorities with the team when needed, handle blockers first, and keep stakeholders informed about progress.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 14,
+      "category": "HR & Introduction",
+      "question": "Describe a challenge you faced at work.",
+      "answer": "At eClerx, I worked on UI-related issues across live web pages. My approach was to reproduce the issue, inspect the relevant HTML, CSS, or JavaScript behavior, check browser differences, and coordinate with teammates where required. I would only claim a specific incident or result when I can describe the actual case accurately.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 15,
+      "category": "HR & Introduction",
+      "question": "What did you learn from your previous job?",
+      "answer": "I gained exposure to live production websites, cross-browser compatibility, content integration, Git-based version control, issue troubleshooting, and Agile-style delivery. It helped me understand that small UI changes also need careful validation.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 16,
+      "category": "HR & Introduction",
+      "question": "Why did you leave eClerx?",
+      "answer": "I completed my Analyst role at eClerx in August 2026. I am now focusing on opportunities that align more directly with my long-term goal of working as a Full Stack or MERN Developer. I would explain the exact reason for leaving based on my actual circumstances.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 17,
+      "category": "HR & Introduction",
+      "question": "What are your career goals?",
+      "answer": "My immediate goal is to join a development team where I can contribute to web application features and strengthen my production-level engineering skills. Over time, I want to become capable of owning complete full-stack modules.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 18,
+      "category": "HR & Introduction",
+      "question": "What do you know about our company?",
+      "answer": "I would research the company's products, customers, technology, and recent work before the interview. I would then connect the role's requirements to my experience in React, Node.js, APIs, databases, and responsive applications.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 19,
+      "category": "HR & Introduction",
+      "question": "Why should we select you over other candidates?",
+      "answer": "I cannot compare myself with candidates I have not met, but I can explain what I offer: hands-on MERN project work, experience supporting live websites, exposure to authentication and payment integrations, and a strong willingness to learn and take responsibility.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 20,
+      "category": "HR & Introduction",
+      "question": "What kind of work environment do you prefer?",
+      "answer": "I prefer a collaborative environment with clear goals, constructive feedback, good engineering practices, and opportunities to learn while delivering useful product work.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 21,
+      "category": "HR & Introduction",
+      "question": "Are you willing to learn a new technology?",
+      "answer": "Yes. My experience with JavaScript, React, Node.js, Python, Java, and SQL has taught me to learn by understanding the fundamentals, reading documentation, building a small example, and applying it to a real task.",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 22,
+      "category": "HR & Introduction",
+      "question": "Do you have any questions for us?",
+      "answer": "Yes. What would the first few months in this role look like? Which technologies and engineering practices does the team use most? How do you measure success for someone joining this position?",
+      "tags": ["HR", "behavioral"]
+    },
+    {
+      "id": 23,
+      "category": "Resume & eClerx Experience",
+      "question": "What was your role at eClerx?",
+      "answer": "I worked as an Analyst at eClerx Services Limited from February 2026 to August 2026 in Mumbai. My work included developing and maintaining UI components, content integration, cross-browser checks, and troubleshooting UI-related issues on live web pages.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 24,
+      "category": "Resume & eClerx Experience",
+      "question": "What were your main responsibilities at eClerx?",
+      "answer": "I developed and maintained UI components for more than 10 live web pages using HTML5, CSS3, and JavaScript. I collaborated with a cross-functional team of more than five members to troubleshoot UI issues, handled content integration and maintenance, and used Git for version control.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 25,
+      "category": "Resume & eClerx Experience",
+      "question": "Which technologies did you use at eClerx?",
+      "answer": "My resume specifically lists HTML5, CSS3, JavaScript, and Git for the work. The focus was on UI components, cross-browser compatibility, content updates, and production website maintenance.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 26,
+      "category": "Resume & eClerx Experience",
+      "question": "What do you mean by cross-browser compatibility?",
+      "answer": "Cross-browser compatibility means making sure a website behaves and appears consistently across different browsers. I check layout, styling, responsiveness, and JavaScript behavior, then fix differences using standards-based HTML, CSS, and JavaScript.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 27,
+      "category": "Resume & eClerx Experience",
+      "question": "How did you troubleshoot a UI issue?",
+      "answer": "I would reproduce the issue, identify the affected page and component, inspect the DOM and styles with browser developer tools, check the console for JavaScript errors, compare behavior across browsers, make a focused change, and retest the affected flow.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 28,
+      "category": "Resume & eClerx Experience",
+      "question": "How did you use Git at eClerx?",
+      "answer": "I used Git for version control while working on code changes and website updates. Git helps track changes, collaborate safely, review history, and manage code versions.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 29,
+      "category": "Resume & eClerx Experience",
+      "question": "What is a production environment?",
+      "answer": "A production environment is the live environment used by real users. Changes there need careful review and testing because defects can directly affect the user experience.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 30,
+      "category": "Resume & eClerx Experience",
+      "question": "What is Agile?",
+      "answer": "Agile is an iterative way of developing software in which work is divided into smaller increments. Teams plan, build, review, and adapt regularly, often using sprints and daily communication.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 31,
+      "category": "Resume & eClerx Experience",
+      "question": "What did working with a cross-functional team teach you?",
+      "answer": "It taught me to communicate clearly, share progress, understand dependencies, and coordinate with people working on different parts of a delivery.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 32,
+      "category": "Resume & eClerx Experience",
+      "question": "Your resume mentions 15+ UI issues. What does that represent?",
+      "answer": "It represents the UI-related issues I collaborated on troubleshooting with the team, as stated in my resume. I would explain individual examples based on the actual issues I handled.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 33,
+      "category": "Resume & eClerx Experience",
+      "question": "Your resume mentions 20+ code changes or updates. Can you explain?",
+      "answer": "I used Git for version control across more than 20 code changes or updates associated with website content integration and maintenance. I can discuss the specific changes I personally worked on when asked.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 34,
+      "category": "Resume & eClerx Experience",
+      "question": "Was eClerx your first software development job?",
+      "answer": "My resume lists the Analyst role at eClerx as my professional experience. I would describe any other internship or employment only if it is part of my actual work history.",
+      "tags": ["resume", "eClerx"]
+    },
+    {
+      "id": 35,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Explain your QuickShow project.",
+      "answer": "QuickShow is a full-stack movie-ticket booking platform built with the MERN stack. It supports movie discovery, interactive seat selection, and booking management. I integrated Clerk for user authentication, Stripe for payment processing, TMDB for movie data, Inngest for background jobs, SMTP email notifications, and an admin dashboard for shows, bookings, and analytics.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 36,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What problem does QuickShow solve?",
+      "answer": "It brings movie discovery and ticket booking into one application. Users can explore movie information, select seats, and manage bookings, while the admin dashboard supports show and booking management.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 37,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Explain the architecture of QuickShow.",
+      "answer": "At a high level, QuickShow has a React-based frontend, a Node.js and Express backend, and MongoDB for application data. It also integrates external services: Clerk for authentication, Stripe for payments, TMDB for movie information, Inngest for background jobs, and SMTP for email notifications. I would explain the exact deployment and request flow based on the implementation.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 38,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What was your role in QuickShow?",
+      "answer": "I worked on building the full-stack application and its key features, including movie discovery, seat selection, booking management, authentication, payment processing, background tasks, notifications, and the admin dashboard. I can go deeper into the modules I personally implemented.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 39,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How does movie discovery work in QuickShow?",
+      "answer": "The project uses the TMDB API to retrieve movie data for discovery. The frontend presents that information so users can browse available movies.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 40,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Why did you use TMDB API?",
+      "answer": "TMDB provides movie-related data through an API, which avoids manually maintaining a movie catalogue and helps the application display movie information from an external source.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 41,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How does seat selection work?",
+      "answer": "The application provides an interactive seat-selection experience as part of the booking flow. A robust implementation must also validate seat availability on the backend before confirming a booking so two users cannot successfully reserve the same seat.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 42,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How does payment work in QuickShow?",
+      "answer": "QuickShow integrates Stripe for payment processing. The application connects the booking flow with Stripe so users can pay for a booking. The backend should verify payment status before treating a booking as paid; I would describe the exact webhook and confirmation implementation according to the code.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 43,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Why did you use Clerk in QuickShow?",
+      "answer": "Clerk provides authentication functionality, helping the application manage user sign-in and identity rather than requiring us to build every authentication flow from scratch.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 44,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What is Inngest used for in QuickShow?",
+      "answer": "Inngest is used for background job processing. In this project, it supports asynchronous tasks such as user synchronization and booking cleanup.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 45,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Why use background jobs?",
+      "answer": "Background jobs allow tasks that do not need to block the user's immediate request to run asynchronously. This can improve responsiveness and make scheduled or retryable work easier to manage.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 46,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How are email notifications handled?",
+      "answer": "QuickShow uses SMTP for automated email notifications. SMTP is the standard protocol used to send email between clients and mail servers.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 47,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What does the QuickShow admin dashboard do?",
+      "answer": "The dashboard supports management of shows and bookings and provides analytics, according to my project description.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 48,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How did you make QuickShow responsive?",
+      "answer": "I used React.js and Tailwind CSS to build a responsive, mobile-first interface that adapts to different screen sizes.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 49,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How did you deploy QuickShow?",
+      "answer": "My resume states that the client and server were deployed as separate services on Vercel.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 50,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What was the most challenging part of QuickShow?",
+      "answer": "The project combines several flows—movie data, seat selection, booking, authentication, payments, background processing, and notifications. I would identify the most challenging part based on the actual issue I solved and explain the debugging steps and final result rather than inventing a story.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 51,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Explain your GreenCart project.",
+      "answer": "GreenCart is a full-stack grocery-delivery application built with the MERN stack. It includes customer and seller-facing modules, JWT-based authentication, REST APIs, cart management, and a seller dashboard for inventory and order handling.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 52,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What are the main features of GreenCart?",
+      "answer": "The main features described in my resume are customer and seller modules, secure JWT-based authentication, RESTful API endpoints, cart management, and a seller dashboard for inventory and order handling.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 53,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How is GreenCart different from QuickShow?",
+      "answer": "QuickShow focuses on movie discovery, seat selection, ticket bookings, and payment integration. GreenCart focuses on grocery shopping, cart management, and seller-side inventory and order handling.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 54,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Why did you use JWT in GreenCart?",
+      "answer": "JWT provides a token-based way to authenticate API requests. After a user signs in, the server can issue a signed token, and protected endpoints can verify it before allowing access.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 55,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "How does cart management work?",
+      "answer": "Cart management keeps track of the products a customer intends to purchase and their quantities. The backend should validate product details and prices rather than trusting values sent by the browser.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 56,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What does the seller dashboard do?",
+      "answer": "The seller dashboard supports inventory and order handling, allowing seller-side operations to be managed through a dedicated interface.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 57,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "What did you learn from building these projects?",
+      "answer": "I gained practical experience connecting frontend interfaces with backend APIs and databases, implementing authentication, integrating external services, designing user flows, and building responsive dashboards.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 58,
+      "category": "Projects: QuickShow & GreenCart",
+      "question": "Which project are you most confident explaining?",
+      "answer": "I can explain both projects. QuickShow demonstrates integrations such as Clerk, Stripe, TMDB, Inngest, and SMTP, while GreenCart demonstrates JWT authentication, REST APIs, cart management, and seller workflows.",
+      "tags": ["projects", "QuickShow", "GreenCart"]
+    },
+    {
+      "id": 59,
+      "category": "JavaScript & React",
+      "question": "What is JavaScript?",
+      "answer": "JavaScript is a programming language commonly used to make web pages interactive. It also runs on servers through environments such as Node.js.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 60,
+      "category": "JavaScript & React",
+      "question": "What are the differences between var, let, and const?",
+      "answer": "var is function-scoped and can be redeclared. let is block-scoped and can be reassigned but not redeclared in the same scope. const is block-scoped and cannot be reassigned after initialization.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 61,
+      "category": "JavaScript & React",
+      "question": "What is hoisting?",
+      "answer": "Hoisting is JavaScript's behavior of processing declarations before code execution. Function declarations can be called before their position in the source, while let and const remain in the temporal dead zone until initialized.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 62,
+      "category": "JavaScript & React",
+      "question": "What is the difference between == and ===?",
+      "answer": "The == operator compares values after type coercion in many cases. The === operator compares without type coercion, so it is generally safer when I want both value and type to match.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 63,
+      "category": "JavaScript & React",
+      "question": "What is a closure?",
+      "answer": "A closure is created when a function remembers variables from its outer lexical scope even after the outer function has finished executing.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 64,
+      "category": "JavaScript & React",
+      "question": "What is the difference between null and undefined?",
+      "answer": "undefined commonly means a variable has been declared but not assigned a value, or a property is missing. null is an intentional representation of no value.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 65,
+      "category": "JavaScript & React",
+      "question": "What is an array?",
+      "answer": "An array is an ordered collection of values. JavaScript arrays can hold values of different types and provide methods such as map, filter, and reduce.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 66,
+      "category": "JavaScript & React",
+      "question": "What is the difference between map and forEach?",
+      "answer": "map creates and returns a new array containing the results of a callback. forEach runs a callback for each element and does not create a transformed array.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 67,
+      "category": "JavaScript & React",
+      "question": "What is filter?",
+      "answer": "filter returns a new array containing only the elements that satisfy a condition.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 68,
+      "category": "JavaScript & React",
+      "question": "What is reduce?",
+      "answer": "reduce processes array elements and combines them into a single accumulated result, such as a sum or grouped object.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 69,
+      "category": "JavaScript & React",
+      "question": "What is a Promise?",
+      "answer": "A Promise represents the eventual completion or failure of an asynchronous operation. It can be pending, fulfilled, or rejected.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 70,
+      "category": "JavaScript & React",
+      "question": "What is async/await?",
+      "answer": "async/await is syntax for working with Promises. An async function returns a Promise, and await pauses that function until the awaited Promise settles.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 71,
+      "category": "JavaScript & React",
+      "question": "What is the event loop?",
+      "answer": "The event loop coordinates JavaScript execution by processing the call stack and queued callbacks. It allows asynchronous operations to be handled without blocking the main thread while they wait.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 72,
+      "category": "JavaScript & React",
+      "question": "What is the DOM?",
+      "answer": "The Document Object Model is a programming representation of an HTML document. JavaScript can use it to read and update page elements.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 73,
+      "category": "JavaScript & React",
+      "question": "What is event bubbling?",
+      "answer": "Event bubbling is when an event triggered on a nested element propagates upward through its ancestors.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 74,
+      "category": "JavaScript & React",
+      "question": "What is event delegation?",
+      "answer": "Event delegation attaches one event listener to a parent and uses event bubbling to handle events from child elements. It can reduce the number of listeners.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 75,
+      "category": "JavaScript & React",
+      "question": "What is the spread operator?",
+      "answer": "The spread operator expands iterable values or object properties. It is commonly used to copy arrays or objects and combine them.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 76,
+      "category": "JavaScript & React",
+      "question": "What is destructuring?",
+      "answer": "Destructuring is syntax for extracting values from arrays or properties from objects into variables.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 77,
+      "category": "JavaScript & React",
+      "question": "What is localStorage?",
+      "answer": "localStorage is browser storage that persists key-value data across browser sessions until it is cleared. It stores strings, so objects usually need JSON serialization.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 78,
+      "category": "JavaScript & React",
+      "question": "What is sessionStorage?",
+      "answer": "sessionStorage stores key-value data for the lifetime of a browser tab session and is cleared when that tab session ends.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 79,
+      "category": "JavaScript & React",
+      "question": "What is React?",
+      "answer": "React is a JavaScript library for building user interfaces using reusable components and declarative rendering.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 80,
+      "category": "JavaScript & React",
+      "question": "What is a React component?",
+      "answer": "A component is a reusable piece of UI. It can accept props, maintain state, and return JSX describing what should appear on screen.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 81,
+      "category": "JavaScript & React",
+      "question": "What is JSX?",
+      "answer": "JSX is a syntax extension that lets developers write markup-like expressions inside JavaScript. React tooling transforms it into JavaScript calls.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 82,
+      "category": "JavaScript & React",
+      "question": "What are props in React?",
+      "answer": "Props are read-only inputs passed from a parent component to a child component. They allow components to be configured and reused.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 83,
+      "category": "JavaScript & React",
+      "question": "What is state in React?",
+      "answer": "State is data managed by a component that can change over time. Updating state causes React to render the component again when needed.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 84,
+      "category": "JavaScript & React",
+      "question": "What is the useState hook?",
+      "answer": "useState lets a functional component store and update state. It returns the current state value and a setter function.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 85,
+      "category": "JavaScript & React",
+      "question": "What is useEffect?",
+      "answer": "useEffect lets a component synchronize with external systems, such as fetching data, subscriptions, or browser APIs. Its dependency array controls when the effect runs.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 86,
+      "category": "JavaScript & React",
+      "question": "What is the virtual DOM?",
+      "answer": "The virtual DOM is a lightweight representation of the UI that React uses to calculate updates before applying necessary changes to the actual DOM.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 87,
+      "category": "JavaScript & React",
+      "question": "Why are keys used in React lists?",
+      "answer": "Keys help React identify which list items changed, were added, or were removed, so it can update the UI correctly.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 88,
+      "category": "JavaScript & React",
+      "question": "What is conditional rendering?",
+      "answer": "Conditional rendering means displaying different UI depending on a condition, such as showing a login button for a signed-out user.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 89,
+      "category": "JavaScript & React",
+      "question": "What is controlled component?",
+      "answer": "A controlled form component gets its value from React state and updates that state through event handlers.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 90,
+      "category": "JavaScript & React",
+      "question": "What is React Router?",
+      "answer": "React Router is a routing library commonly used to navigate between different views or routes in a React single-page application.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 91,
+      "category": "JavaScript & React",
+      "question": "What is Tailwind CSS?",
+      "answer": "Tailwind CSS is a utility-first CSS framework. It provides small utility classes that can be composed directly in markup to style responsive interfaces.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 92,
+      "category": "JavaScript & React",
+      "question": "What is responsive web design?",
+      "answer": "Responsive web design makes an interface adapt to different screen sizes and devices using flexible layouts, responsive units, and media queries or responsive utility classes.",
+      "tags": ["JavaScript", "React", "frontend"]
+    },
+    {
+      "id": 93,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is Node.js?",
+      "answer": "Node.js is a JavaScript runtime built on the V8 engine. It allows JavaScript to run outside the browser, commonly for backend services and APIs.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 94,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is Express.js?",
+      "answer": "Express.js is a lightweight web framework for Node.js. It provides routing and middleware features for building web servers and REST APIs.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 95,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is middleware in Express?",
+      "answer": "Middleware is a function that runs during the request-response cycle. It can inspect or modify the request, perform authentication, log activity, handle errors, or pass control to the next middleware.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 96,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is a REST API?",
+      "answer": "A REST API exposes resources through HTTP endpoints and uses standard HTTP methods such as GET, POST, PUT, PATCH, and DELETE.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 97,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is the difference between GET and POST?",
+      "answer": "GET is generally used to retrieve data and should not change server state. POST is generally used to submit data or create a resource and may change server state.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 98,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is the difference between PUT and PATCH?",
+      "answer": "PUT generally replaces a resource representation, while PATCH applies a partial update to a resource.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 99,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What are HTTP status codes?",
+      "answer": "HTTP status codes communicate the result of a request. For example, 200 means success, 201 means created, 400 means bad request, 401 means unauthenticated, 403 means forbidden, 404 means not found, and 500 means server error.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 100,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is CORS?",
+      "answer": "CORS stands for Cross-Origin Resource Sharing. It is a browser security mechanism that lets a server specify which origins may access its resources from browser-based requests.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 101,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is MongoDB?",
+      "answer": "MongoDB is a NoSQL document database that stores data in flexible BSON documents organized into collections.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 102,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is the difference between SQL and NoSQL?",
+      "answer": "Relational SQL databases organize data into tables with defined relationships and schemas. NoSQL databases such as MongoDB use document-oriented or other flexible data models. The choice depends on data structure and application requirements.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 103,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is a collection in MongoDB?",
+      "answer": "A collection is a group of MongoDB documents, similar in broad purpose to a table in a relational database.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 104,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is a document in MongoDB?",
+      "answer": "A document is an individual record stored in BSON format, typically as field-value pairs.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 105,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is Mongoose?",
+      "answer": "Mongoose is an object data modeling library for MongoDB and Node.js. It provides schemas, models, validation, and convenient database operations.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 106,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is an index in MongoDB?",
+      "answer": "An index is a data structure that helps MongoDB find documents more efficiently for supported queries. Indexes can improve reads but use storage and add work to writes.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 107,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is aggregation in MongoDB?",
+      "answer": "Aggregation is a pipeline-based way to process documents through stages such as matching, grouping, sorting, and projecting results.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 108,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is authentication?",
+      "answer": "Authentication verifies who a user is, for example by checking login credentials or validating an identity token.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 109,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is authorization?",
+      "answer": "Authorization determines what an authenticated user is allowed to access or do. Authentication asks who the user is; authorization asks what they can do.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 110,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is JWT?",
+      "answer": "JWT stands for JSON Web Token. It is a compact token format often used to carry signed claims between parties. A server can verify the token's signature and claims before granting access.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 111,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What are the parts of a JWT?",
+      "answer": "A typical JWT has three parts separated by dots: header, payload, and signature. The header describes the token type and algorithm, the payload contains claims, and the signature helps verify integrity.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 112,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "Is JWT encrypted?",
+      "answer": "A standard signed JWT is not encrypted by default. Its payload is usually Base64URL-encoded and can be decoded, so sensitive information should not be placed in it. Encryption requires a separate JWE approach.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 113,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "Where should passwords be stored?",
+      "answer": "Passwords should never be stored as plain text. They should be hashed using a password-hashing algorithm designed for passwords, with appropriate salts and work factors, such as bcrypt or Argon2.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 114,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is bcrypt?",
+      "answer": "bcrypt is a password-hashing function designed to make password guessing more expensive. It uses a salt and configurable work factor.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 115,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is hashing?",
+      "answer": "Hashing transforms input into a fixed-length digest. Password hashing uses deliberately expensive algorithms, while general-purpose hashes are designed for different use cases.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 116,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is environment variable?",
+      "answer": "An environment variable stores configuration outside source code, such as API keys, database URLs, and secrets. It helps separate configuration between development and production.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 117,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "Why should API keys not be committed to GitHub?",
+      "answer": "API keys are credentials. If exposed, someone else may use the service or access resources. They should be stored securely in environment variables or a secrets manager and rotated if exposed.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 118,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is input validation?",
+      "answer": "Input validation checks that incoming data has the expected type, format, length, and allowed values before the application processes it.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 119,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "How do you protect an API?",
+      "answer": "Common measures include authentication, authorization, input validation, rate limiting, secure secret handling, HTTPS, careful error handling, logging, and keeping dependencies updated.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 120,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is SQL injection?",
+      "answer": "SQL injection is an attack where untrusted input changes the meaning of a SQL query. Parameterized queries and safe query construction help prevent it.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 121,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is XSS?",
+      "answer": "Cross-site scripting is an attack where malicious script runs in another user's browser. Output encoding, safe rendering, content security policies, and careful handling of untrusted HTML help reduce the risk.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 122,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is CSRF?",
+      "answer": "Cross-site request forgery tricks a user's browser into sending an unwanted authenticated request. CSRF tokens, SameSite cookies, and origin checks can help defend against it.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 123,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is the difference between 401 and 403?",
+      "answer": "401 means the request lacks valid authentication credentials. 403 means the server understood the request but refuses access, often because the authenticated user lacks permission.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 124,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is pagination?",
+      "answer": "Pagination divides a large result set into smaller pages, reducing response size and making data easier to navigate.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 125,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is error handling in Node.js?",
+      "answer": "Error handling means detecting failures, passing errors to appropriate handlers, returning safe and consistent responses, and logging enough detail for debugging without exposing secrets.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 126,
+      "category": "Node.js, Express, MongoDB & Security",
+      "question": "What is the difference between synchronous and asynchronous code?",
+      "answer": "Synchronous code runs step by step and waits for each operation to finish. Asynchronous code can start an operation and continue other work while waiting for the result, which is useful for I/O tasks.",
+      "tags": ["backend", "security", "database"]
+    },
+    {
+      "id": 127,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Tell me about your MCA.",
+      "answer": "I completed my Master of Computer Applications from Mumbai Educational Trust (MET), Mumbai, in July 2026, with a CGPA of 8.36.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 128,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Tell me about your bachelor's degree.",
+      "answer": "I completed a Bachelor of Computer Science from S.K. Somaiya College in April 2021, with a CGPA of 7.93.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 129,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Why did you choose MCA?",
+      "answer": "I chose MCA to strengthen my computer science foundation and build practical skills for software development. My focus has been on web development and full-stack application building.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 130,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Which subjects are you comfortable with?",
+      "answer": "My resume lists a foundation in OOPs, DBMS, SQL, and software development concepts. I would discuss the subjects I can explain confidently with examples.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 131,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Tell me about your certifications.",
+      "answer": "My certifications include AWS Academy Graduate credentials in Machine Learning Foundations and Generative AI Foundations, Complete Core Java Programming from Infosys Springboard, Python Fundamentals from Infosys Springboard, and Prompt Engineering Certification.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 132,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What did you learn in AWS Machine Learning Foundations?",
+      "answer": "The certification represents foundational learning in machine learning concepts through AWS Academy. I would describe the specific topics and exercises I completed rather than claim production ML experience.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 133,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What did you learn in Generative AI Foundations?",
+      "answer": "I gained foundational exposure to generative AI concepts through AWS Academy. I distinguish that learning from hands-on production experience unless I have a specific project to demonstrate.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 134,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is OOP?",
+      "answer": "Object-oriented programming organizes software around objects that combine data and behavior. Common principles include encapsulation, inheritance, polymorphism, and abstraction.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 135,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is encapsulation?",
+      "answer": "Encapsulation bundles data and related methods together and controls access to internal state, helping protect an object's invariants.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 136,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is inheritance?",
+      "answer": "Inheritance allows a class to derive properties and behavior from another class, supporting reuse and specialization.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 137,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is polymorphism?",
+      "answer": "Polymorphism allows different types to be used through a common interface, with each type providing its own behavior.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 138,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is abstraction?",
+      "answer": "Abstraction exposes essential behavior while hiding implementation details, helping reduce complexity.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 139,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is DBMS?",
+      "answer": "A Database Management System is software used to create, store, retrieve, update, and manage data while providing features such as access control and consistency.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 140,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is SDLC?",
+      "answer": "The Software Development Life Cycle is a structured process for planning, designing, developing, testing, deploying, and maintaining software.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 141,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is the difference between frontend and backend?",
+      "answer": "The frontend is the part users interact with in the browser. The backend handles application logic, APIs, authentication, and data access behind the interface.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 142,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is an API?",
+      "answer": "An API is a defined interface that allows software systems or components to communicate. A web API commonly exposes operations over HTTP.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 143,
+      "category": "Education, Core CS & Additional HR",
+      "question": "How do you debug an application?",
+      "answer": "I first reproduce the problem and understand the expected versus actual behavior. Then I inspect browser or server logs, narrow down the responsible component, test a focused fix, and verify related flows.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 144,
+      "category": "Education, Core CS & Additional HR",
+      "question": "How do you learn a new framework?",
+      "answer": "I start with the official documentation and core concepts, build a small working example, then apply the framework to a practical feature. I also test assumptions and review common best practices.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 145,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What would you do if you did not know the answer to a technical question?",
+      "answer": "I would be honest about what I know, explain how I would investigate the problem, and avoid guessing. I would use documentation, small experiments, and guidance from the team to learn it.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 146,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What if a production bug is reported?",
+      "answer": "I would understand the impact and reproduce the issue if possible, gather logs and relevant details, inform the appropriate team members, prioritize based on severity, implement a safe fix, and verify it before and after release.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 147,
+      "category": "Education, Core CS & Additional HR",
+      "question": "How do you ensure code quality?",
+      "answer": "I aim for readable and maintainable code, clear naming, small focused functions, validation, error handling, and testing of important paths. I also value code reviews and consistent project conventions.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 148,
+      "category": "Education, Core CS & Additional HR",
+      "question": "How do you handle a disagreement with a teammate?",
+      "answer": "I would listen to their reasoning, compare options against requirements and evidence, and discuss trade-offs respectfully. The goal is to choose the best solution for the product, not to win an argument.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 149,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What would you do if you made a mistake?",
+      "answer": "I would acknowledge it, assess the impact, inform the relevant people, correct it safely, and understand what could prevent the same issue in the future.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 150,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Are you comfortable with code reviews?",
+      "answer": "Yes. Code reviews help catch defects, share knowledge, and improve consistency. I would explain my decisions and be open to making improvements.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 151,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you have experience with AWS?",
+      "answer": "My resume lists AWS EC2 and S3 fundamentals and AWS Academy certifications. I would describe this as foundational knowledge, not claim extensive production cloud administration experience.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 152,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you know Python?",
+      "answer": "Yes. Python is listed among my skills, and I have completed Python Fundamentals through Infosys Springboard. My main project focus in the resume is the MERN stack.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 153,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you know Java?",
+      "answer": "Yes. Java is listed among my programming languages, and I completed the Complete Core Java Programming certification from Infosys Springboard.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 154,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you know SQL?",
+      "answer": "Yes. SQL is listed among my technical skills, along with MySQL and database design. I understand that SQL is used to query and manage relational data.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 155,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is your notice period?",
+      "answer": "My notice period is not specified in the information available here. I would confirm my current employment status and actual availability before answering.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 156,
+      "category": "Education, Core CS & Additional HR",
+      "question": "When can you join?",
+      "answer": "My joining availability is not specified in my resume. I would provide the actual earliest joining date based on my current commitments.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 157,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is your expected salary?",
+      "answer": "My expected compensation is not specified in my resume. I would discuss it based on the role's responsibilities, market range, and the company's compensation structure.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 158,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Are you willing to relocate?",
+      "answer": "My resume lists Mumbai, Maharashtra as my location. My willingness to relocate or work from another location should be answered according to my actual preference.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 159,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Are you comfortable working from the office?",
+      "answer": "I would confirm my actual preference and the role's work arrangement before giving a definite answer.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 160,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Are you comfortable with shifts or flexible hours?",
+      "answer": "I would like to understand the shift timings and expectations, then confirm based on my availability and circumstances.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 161,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you have any gaps in your education or employment?",
+      "answer": "My resume lists my bachelor's degree in April 2021, MCA in July 2026, and eClerx employment from February to August 2026. I would explain the timeline accurately and provide context for any period the interviewer asks about.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 162,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What are your hobbies?",
+      "answer": "My resume does not specify hobbies, so I would answer with my genuine interests rather than inventing them.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 163,
+      "category": "Education, Core CS & Additional HR",
+      "question": "What is your biggest achievement?",
+      "answer": "A relevant achievement is building end-to-end full-stack projects such as QuickShow and GreenCart while also gaining exposure to live production websites at eClerx. I would add a specific measurable outcome only if I can substantiate it.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 164,
+      "category": "Education, Core CS & Additional HR",
+      "question": "Do you have any questions about the role?",
+      "answer": "I would like to know the team's current technical priorities, the main responsibilities for this position, the development and review process, and what success looks like in the first 90 days.",
+      "tags": ["education", "general", "HR"]
+    },
+    {
+      "id": 165,
+      "category": "Practical Development & Integrations",
+      "question": "How would you design a login flow?",
+      "answer": "The frontend collects credentials and sends them securely over HTTPS to the backend. The backend validates input, verifies the password against its stored hash, and establishes an authenticated session or returns a signed token. Protected endpoints then verify the session or token and enforce authorization.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 166,
+      "category": "Practical Development & Integrations",
+      "question": "How would you design a product listing API?",
+      "answer": "I would define a GET endpoint that supports pagination, filtering, sorting, and search. The backend would validate query parameters, query the database efficiently, and return a consistent response with results and pagination metadata.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 167,
+      "category": "Practical Development & Integrations",
+      "question": "How would you prevent duplicate bookings for the same seat?",
+      "answer": "I would enforce seat availability on the server, not rely only on frontend state. The booking operation should use an atomic database operation or transaction/unique constraint where appropriate, and payment confirmation should be coordinated with booking state.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 168,
+      "category": "Practical Development & Integrations",
+      "question": "How would you handle payment failure?",
+      "answer": "I would not mark the booking as paid unless the payment provider confirms success. I would handle failed or pending states clearly, allow safe retry where appropriate, and reconcile payment status using verified provider events such as webhooks.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 169,
+      "category": "Practical Development & Integrations",
+      "question": "What is a webhook?",
+      "answer": "A webhook is an HTTP callback sent by one system to another when an event occurs. The receiving backend should verify the sender's signature and process events safely, including handling duplicate deliveries.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 170,
+      "category": "Practical Development & Integrations",
+      "question": "What is Stripe?",
+      "answer": "Stripe is a payment platform that provides APIs and tools for accepting and managing online payments. In QuickShow, my resume lists Stripe integration for payment processing.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 171,
+      "category": "Practical Development & Integrations",
+      "question": "What is Clerk?",
+      "answer": "Clerk is an authentication and user-management platform. QuickShow uses Clerk for secure user authentication, according to my resume.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 172,
+      "category": "Practical Development & Integrations",
+      "question": "What is SMTP?",
+      "answer": "SMTP stands for Simple Mail Transfer Protocol. It is used to send email, and QuickShow uses SMTP for automated email notifications.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 173,
+      "category": "Practical Development & Integrations",
+      "question": "What is TMDB?",
+      "answer": "TMDB is The Movie Database, which provides movie and entertainment metadata through an API. QuickShow uses it for live movie data.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 174,
+      "category": "Practical Development & Integrations",
+      "question": "What is Vercel?",
+      "answer": "Vercel is a platform for deploying web applications. My resume states that QuickShow's client and server were deployed as separate services on Vercel.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 175,
+      "category": "Practical Development & Integrations",
+      "question": "What is Git?",
+      "answer": "Git is a distributed version control system that tracks changes in files and supports branching and collaboration.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 176,
+      "category": "Practical Development & Integrations",
+      "question": "What is the difference between Git and GitHub?",
+      "answer": "Git is the version control tool. GitHub is a hosting and collaboration platform for Git repositories, with features such as pull requests and issue tracking.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 177,
+      "category": "Practical Development & Integrations",
+      "question": "What is a branch in Git?",
+      "answer": "A branch is an independent line of development. It lets developers work on a feature or fix without directly changing the main branch.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 178,
+      "category": "Practical Development & Integrations",
+      "question": "What is a pull request?",
+      "answer": "A pull request proposes merging changes from one branch into another. It supports code review, discussion, and automated checks before merging.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 179,
+      "category": "Practical Development & Integrations",
+      "question": "What is npm?",
+      "answer": "npm is the package manager commonly used with Node.js. It installs dependencies and runs scripts defined in package.json.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 180,
+      "category": "Practical Development & Integrations",
+      "question": "What is package.json?",
+      "answer": "package.json describes a Node.js project, including metadata, scripts, and dependencies.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 181,
+      "category": "Practical Development & Integrations",
+      "question": "What is the difference between authentication and authorization in an admin dashboard?",
+      "answer": "Authentication verifies the person signing in. Authorization checks whether that user has an admin role or permission to manage shows, bookings, inventory, or other restricted resources.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 182,
+      "category": "Practical Development & Integrations",
+      "question": "Why is server-side validation important?",
+      "answer": "Client-side validation improves user experience but can be bypassed. Server-side validation is necessary because the backend is the trusted boundary for enforcing data rules.",
+      "tags": ["practical", "API", "deployment"]
+    },
+    {
+      "id": 183,
+      "category": "Practical Development & Integrations",
+      "question": "How would you secure environment variables in deployment?",
+      "answer": "I would store secrets in the hosting provider's environment-variable or secret-management settings, restrict access, avoid logging them, and rotate any secret that may have been exposed.",
+      "tags": ["practical", "API", "deployment"]
+    }
+  ]
+}
