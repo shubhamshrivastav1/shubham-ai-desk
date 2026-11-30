@@ -20,6 +20,20 @@ Shubham AI Desk – Personal AI Workspace with AI Interview Assistant, Resume-Ba
 
 </div>
 
+
+
+## 🚀 Live Demo
+
+[**View Shubham AI Desk – Live Demo**](https://shubham-ai-desk-1s8e.vercel.app/)
+
+## ⚙️ Backend API
+
+[**Shubham AI Desk – Backend API**](https://shubham-ai-desk.vercel.app/)
+
+## ⚙️ Backend API Health Check
+
+[**Check Backend API Status**](https://shubham-ai-desk.vercel.app/health)
+
 ---
 
 ## Overview
