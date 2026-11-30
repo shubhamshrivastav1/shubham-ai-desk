@@ -11,7 +11,7 @@ const LINKS = {
   github: 'https://github.com/shubhamshrivastav1',
   portfolio: 'https://shubham-portfolio-six-gamma.vercel.app/',
 };
-const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/$/, '');
+const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '');
 const starters = ['Tell me about yourself', 'What are your technical skills?', 'Explain the QuickShow project', 'Why should we hire you?'];
 const skills = ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'JWT Auth', 'Java', 'Python', 'SQL', 'Tailwind CSS', 'Git & GitHub'];
 const projects = [
@@ -46,21 +46,86 @@ function App() {
   const send = async (value = question) => {
     const clean = value.trim();
     if (!clean || loading) return;
-    setSection('chat'); setQuestion(''); setError(''); setMessages(prev => [...prev, { role: 'user', text: clean }]); setLoading(true);
+
+    setSection('chat');
+    setQuestion('');
+    setError('');
+    setMessages(prev => [
+      ...prev,
+      { role: 'user', text: clean },
+      { role: 'assistant', text: '' },
+    ]);
+    setLoading(true);
+
     try {
       const response = await fetch(`${API_URL}/chat`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ question: clean }),
       });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(data.detail || `Server error (${response.status})`);
-      if (!data.answer) throw new Error('The assistant returned an empty response.');
-      setMessages(prev => [...prev, { role: 'assistant', text: data.answer }]);
+
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.detail || `Server error (${response.status})`);
+      }
+
+      if (!response.body) {
+        throw new Error('Streaming is not supported by this browser.');
+      }
+
       setApiState('online');
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        const chunk = decoder.decode(value, { stream: true });
+        if (chunk) {
+          setMessages(prev => {
+            const updated = [...prev];
+            const lastIndex = updated.length - 1;
+            if (updated[lastIndex]?.role === 'assistant') {
+              updated[lastIndex] = {
+                ...updated[lastIndex],
+                text: updated[lastIndex].text + chunk,
+              };
+            }
+            return updated;
+          });
+        }
+      }
+
+      const remaining = decoder.decode();
+      if (remaining) {
+        setMessages(prev => {
+          const updated = [...prev];
+          const lastIndex = updated.length - 1;
+          if (updated[lastIndex]?.role === 'assistant') {
+            updated[lastIndex] = {
+              ...updated[lastIndex],
+              text: updated[lastIndex].text + remaining,
+            };
+          }
+          return updated;
+        });
+      }
+
     } catch (err) {
-      setError(`${err.message}. Check that the HireMeAI backend is running and VITE_API_URL is configured correctly.`);
+      setMessages(prev => {
+        const updated = [...prev];
+        const lastIndex = updated.length - 1;
+        if (updated[lastIndex]?.role === 'assistant' && !updated[lastIndex].text) {
+          updated.pop();
+        }
+        return updated;
+      });
+      setError(`${err.message}. Check that the backend is running and VITE_API_URL is configured correctly.`);
       setApiState('offline');
-    } finally { setLoading(false); }
+    } finally {
+      setLoading(false);
+    }
   };
   const copyAnswer = async (text, index) => { try { await navigator.clipboard.writeText(text); setCopied(index); setTimeout(() => setCopied(-1), 1400); } catch { setError('Clipboard access is unavailable in this browser.'); } };
 
@@ -110,7 +175,7 @@ function App() {
 function ChatPanel({expanded=false,messages,setQuestion,question,send,loading,error,chatEnd,copyAnswer,copied,starters,newChat,chatCount}) {
   return <section className={`assistant-panel ${expanded?'assistant-expanded':''}`}><div className="panel-head"><div className="panel-title"><div className="bot-orb"><Sparkles size={19}/></div><div><h2>Ask Shubham AI</h2><p>Your personal profile assistant</p></div></div><div className="ready-pill"><i/>{loading?'THINKING': 'READY TO CHAT'}</div></div>
     <div className="chat-context"><div className="context-icon"><Zap size={16}/></div><div><b>Resume-powered answers</b><small>Answers grounded in Shubham's resume and prepared interview Q&A.</small></div><button onClick={newChat} title="Start a new chat" aria-label="Start a new chat"><Plus size={17}/></button></div>
-    <div className="chat-area"><div className="chat-date"><span/> NEW CONVERSATION <span/></div>{messages.map((m,i)=><div className={`message-row ${m.role==='user'?'user-row':''}`} key={`${i}-${m.role}`}><div className={`message-avatar ${m.role==='user'?'user-avatar':''}`}>{m.role==='user'?'SS':<Sparkles size={15}/>}</div><div className={`bubble ${m.role==='user'?'user-bubble':'ai-bubble'}`}>{m.role==='assistant'&&<div className="bubble-label">SHUBHAM AI <i/> </div>}<p>{m.text}</p>{m.role==='assistant'&&i>0&&<button className="copy-answer" onClick={()=>copyAnswer(m.text,i)}>{copied===i?<Check size={12}/>:<Copy size={12}/>} {copied===i?'Copied':'Copy answer'}</button>}</div></div>)}{loading&&<div className="message-row"><div className="message-avatar"><Sparkles size={15}/></div><div className="bubble ai-bubble"><div className="typing"><span/><span/><span/><small>Shubham AI is thinking…</small></div></div></div>}<div ref={chatEnd}/></div>
+    <div className="chat-area"><div className="chat-date"><span/> NEW CONVERSATION <span/></div>{messages.map((m,i)=><div className={`message-row ${m.role==='user'?'user-row':''}`} key={`${i}-${m.role}`}><div className={`message-avatar ${m.role==='user'?'user-avatar':''}`}>{m.role==='user'?'SS':<Sparkles size={15}/>}</div><div className={`bubble ${m.role==='user'?'user-bubble':'ai-bubble'}`}>{m.role==='assistant'&&<div className="bubble-label">SHUBHAM AI <i/> </div>}<p>{m.text}</p>{m.role==='assistant'&&i>0&&<button className="copy-answer" onClick={()=>copyAnswer(m.text,i)}>{copied===i?<Check size={12}/>:<Copy size={12}/>} {copied===i?'Copied':'Copy answer'}</button>}</div></div>)}{loading && messages[messages.length - 1]?.role === 'assistant' && messages[messages.length - 1]?.text === '' && <div className="message-row"><div className="message-avatar"><Sparkles size={15}/></div><div className="bubble ai-bubble"><div className="typing"><span/><span/><span/><small>Shubham AI is thinking…</small></div></div></div>}<div ref={chatEnd}/></div>
     {error&&<div className="error-message">{error}</div>}
     <div className="suggestions"><span>TRY ASKING</span>{starters.map(s=><button key={s} disabled={loading} onClick={()=>send(s)}>{s}</button>)}</div>
     <form className="composer" onSubmit={e=>{e.preventDefault();send();}}><span className="composer-spark"><Sparkles size={16}/></span><input id="chat-input" value={question} onChange={e=>setQuestion(e.target.value)} placeholder="Ask anything about Shubham…" maxLength={5000} disabled={loading}/><button className="send-button" type="submit" disabled={!question.trim()||loading} aria-label="Send message"><Send size={16}/></button></form>
